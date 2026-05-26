@@ -1,0 +1,15 @@
+{
+  "name": "miniview",
+  "version": "1.0.0",
+  "description": "Just a webview with electronjs",
+  "license": "MIT",
+  "author": "Delfi-CH <delfi@delfi.dev>",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^42.2.0"
+  }
+}
